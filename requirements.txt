@@ -1,0 +1,20 @@
+# Core agent framework
+google-adk[extensions]>=2.0,<3.0
+google-genai>=1.0
+google-adk[litellm]>=2.0,<3.0
+
+# Embeddings + vector store (Steps 15-17)
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+
+# UI (Step 18)
+gradio==6.14.0
+
+# Config + env
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Tests
+pytest>=8.0
+pytest-asyncio>=0.23

@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets
+.env
+
+# Local scratch and personal drafts
+scratch/
+src/prompts/system_full.md.target
+
+# Runtime data (SQLite dbs, FAISS index) — not for distribution
+data/
+
+# Private working documents
+docs/memgpt_lite_implementation_guide.md
+
+# OS artifacts
+.DS_Store
+Thumbs.db

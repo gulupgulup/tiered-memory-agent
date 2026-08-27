@@ -1,0 +1,50 @@
+# MemGPT-lite configuration
+# Edit this file to swap models, tune retries, or change storage paths.
+
+app:
+  name: memgpt-lite
+  user_id: demo_user            # single-user demo scope for v1
+
+model:
+  provider: gemini
+  name: gemini-3.6-flash
+  retry:
+    attempts: 5
+    exp_base: 7
+    initial_delay: 1
+    http_status_codes: [429, 500, 503, 504]
+
+# model:
+#   # Main LLM. Swap to a Claude model here for demo recording if rate-limited.
+#   provider: openrouter                              # "gemini" or "openrouter"
+#   name: "openrouter/google/gemini-3.7-flash"      # or openrouter/deepseek/deepseek-chat, etc.
+#   retry:
+#     attempts: 5
+#     exp_base: 7
+#     initial_delay: 1
+#     http_status_codes: [429, 500, 503, 504]
+
+# All persistent storage lives under this directory.
+# On HuggingFace Spaces, set MEMGPT_DATA_DIR=/data to use the persistent volume.
+storage:
+  data_dir: ./data
+  sessions_db: sessions.db      # ADK DatabaseSessionService (SQLite)
+  recall_db: recall.db          # SQLite + FTS5 (Step 11)
+  archival_db: archival.db      # SQLite for archival text (Step 16)
+  archival_index: archival.faiss # FAISS index file (Step 16)
+  embeddings_cache: hf_cache
+
+embeddings:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384                      # output dimension for all-MiniLM-L6-v2
+
+memory:
+  recall:
+    page_size: 5
+  archival:
+    page_size: 5
+
+# --- v2 / future work: not used in v1 ---
+# context:
+#   warning_threshold: 0.70     # inject "memory pressure" system alert
+#   flush_threshold: 1.00       # evict FIFO batch + regenerate recursive summary
