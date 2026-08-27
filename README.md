@@ -1,3 +1,5 @@
+---
+
 # MemGPT-lite
 
 An LLM agent that remembers you across sessions, built on the MemGPT paper's tiered-memory design.
@@ -202,3 +204,5 @@ This is a scoped implementation of the MemGPT paper, not a full reproduction. Th
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+---
