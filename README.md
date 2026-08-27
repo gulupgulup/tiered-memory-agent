@@ -1,4 +1,15 @@
 ---
+title: MemGPT-lite
+emoji: 🧠
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: 6.14.0
+app_file: app/gradio_app.py
+pinned: false
+license: mit
+short_description: An LLM agent with tiered memory. Try "New Session".
+---
 
 # MemGPT-lite
 
@@ -204,5 +215,3 @@ This is a scoped implementation of the MemGPT paper, not a full reproduction. Th
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
-
----
