@@ -15,7 +15,7 @@ short_description: An LLM agent with tiered memory. Try "New Session".
 
 An LLM agent that remembers you across sessions, built on the MemGPT paper's tiered-memory design.
 
-**[Live demo — coming soon]** · **[Code](https://github.com/gulupgulup/tiered-memory-agent)** · Paper: [MemGPT (arXiv 2310.08560)](https://arxiv.org/abs/2310.08560)
+**[Live demo](https://huggingface.co/spaces/gulupgulup/tiered-memory-agent)** · **[Code](https://github.com/gulupgulup/tiered-memory-agent)** · Paper: [MemGPT (arXiv 2310.08560)](https://arxiv.org/abs/2310.08560)
 
 ---
 
